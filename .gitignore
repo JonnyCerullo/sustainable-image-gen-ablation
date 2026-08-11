@@ -1,0 +1,6 @@
+outputs/
+emissions_logs/
+llama_model_path.txt
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
