@@ -1,4 +1,4 @@
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JonnyCerullo/sustainable-image-gen-ablation/blob/main/AI_Industry_project.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JonnyCerullo/sustainable-image-gen-ablation/blob/main/sustainable-image-gen-ablation.ipynb)
 
 # Sequential Image Generation - Ablation Study
 
