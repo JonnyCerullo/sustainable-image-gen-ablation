@@ -1,0 +1,15 @@
+diffusers>=0.25.0
+transformers>=4.36.0
+accelerate>=0.25.0
+torch>=2.1.0
+llama-cpp-python>=0.2.0
+codecarbon>=2.3.0
+lpips>=0.1.4
+open-clip-torch>=2.24.0
+clip-interrogator>=0.6.0
+Pillow>=10.0.0
+numpy>=1.24.0
+pandas>=1.5.0
+matplotlib>=3.7.0
+huggingface-hub>=0.20.0
+safetensors>=0.4.0
